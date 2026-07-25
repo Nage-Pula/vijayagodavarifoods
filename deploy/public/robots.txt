@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /account
+Disallow: /account/
+Disallow: /checkout
+Disallow: /checkout/
+Disallow: /auth
+Disallow: /auth/
+
+Sitemap: https://vijayagodavarifoods.com/sitemap.xml

@@ -1,0 +1,16 @@
+{
+  "name": "Vijaya Godavari Foods",
+  "short_name": "VGF",
+  "description": "Authentic Pulasa Fish Curry and Andhra seafood from Ubalanka, Konaseema",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fef3c7",
+  "theme_color": "#92400e",
+  "icons": [
+    {
+      "src": "/vgp.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}

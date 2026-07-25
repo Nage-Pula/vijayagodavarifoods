@@ -1,0 +1,23 @@
+{
+  "name": "vijayagoda-server",
+  "version": "1.0.0",
+  "description": "Node.js, Express & MySQL Backend for Vijaya Godavari Foods Clone",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.2.0",
+    "mysql2": "^3.10.0",
+    "nodemailer": "^9.0.3",
+    "ua-parser-js": "^2.0.3",
+    "express-rate-limit": "^7.5.0"
+  }
+}
